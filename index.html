@@ -285,6 +285,22 @@ body.is-cover #logo{opacity:0}
 .phones.two img:nth-child(1){left:10px;transform:translateY(-50%) rotate(-5deg);z-index:1}
 .phones.two img:nth-child(2){right:10px;transform:translateY(-47%) rotate(4deg);z-index:2}
 
+
+/* app showcase (browser frames) */
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;max-width:1380px}
+.app{display:flex;flex-direction:column;gap:14px;min-width:0}
+.browser{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 30px 60px -30px rgba(20,20,20,.45);margin-bottom:6px}
+.browser .bar{display:flex;align-items:center;gap:7px;height:34px;padding:0 14px;background:var(--onyx)}
+.browser .bar i{width:10px;height:10px;border-radius:50%;background:#4a4a46}
+.browser .bar i:first-child{background:var(--tangerine)}
+.browser .bar span{margin-left:12px;font-family:var(--f-mono);font-size:13px;color:#c9c9c4;background:rgba(255,255,255,.08);padding:4px 14px;border-radius:999px}
+.browser img{display:block;width:100%;height:auto;margin:0;max-width:none;max-height:none}
+.app h3{font-size:30px}
+.app p{font-size:20px;line-height:1.4;color:#3a3a37}
+.facts{display:flex;gap:10px;flex-wrap:wrap}
+.facts span{display:inline-flex;align-items:baseline;gap:7px;font-size:16px;font-weight:600;color:var(--muted);padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.facts b{font-family:var(--f-display);font-size:21px;font-weight:800;color:var(--onyx)}
+
 @media (prefers-reduced-motion:reduce){#bg,#bg::after{transition:none}}
 </style>
 
@@ -328,13 +344,13 @@ body.is-cover #logo{opacity:0}
     <div class="stack">
       <div class="sc sc1 a"><div><h3>Muhammad Ulul Arhami</h3><p>Otomatisasi data lab, papan pantau, LHU otomatis, aplikasi web.</p></div><div class="k">4<small>bidang kerja</small></div></div>
       <div class="sc sc2 a"><div><h3>Dzakkiyansyah</h3><p>Hak akses, log aktivitas, notifikasi WhatsApp, keuangan.</p></div><div class="k">5<small>pembaruan sistem</small></div></div>
-      <div class="sc sc3 a"><div><h3>Bagian Umum · Prakom</h3><p>Rapat daring, perangkat pegawai, pencetak, dokumen kegiatan.</p></div><div class="k">3<small>layanan harian</small></div></div>
+      <div class="sc sc3 a"><div><h3>Bagian Umum · Prakom</h3><p>Rapat daring, perangkat pegawai, dan pencetak.</p></div><div class="k">2<small>layanan harian</small></div></div>
       <div class="sc sc4 a"><div><h3>Rafika Syifa &amp; Dina Febriayanti</h3><p>Pranata Humas: kinerja Instagram dan TikTok Labkesmas.</p></div><div class="k">2<small>platform</small></div></div>
     </div>
   </div>
 </section>
 
-<!-- 3 ULUL 1/3 · OTOMATISASI DATA -->
+<!-- 3 ULUL 1/4 · OTOMATISASI DATA -->
 <section data-obj="tubes" data-scale=".45" data-who="Muhammad Ulul Arhami" data-wipe>
   <div class="s">
     <p class="eyebrow a">Muhammad Ulul Arhami · 1 · Otomatisasi Data Laboratorium</p>
@@ -376,7 +392,7 @@ body.is-cover #logo{opacity:0}
   </div>
 </section>
 
-<!-- 4 ULUL 2/3 · PAPAN PANTAU + LHU -->
+<!-- 4 ULUL 2/4 · PAPAN PANTAU + LHU -->
 <section data-obj="centrifuge" data-who="Muhammad Ulul Arhami">
   <div class="s">
     <p class="eyebrow a">2 · Papan Pantau &nbsp;·&nbsp; 3 · LHU Otomatis</p>
@@ -403,12 +419,12 @@ body.is-cover #logo{opacity:0}
   </div>
 </section>
 
-<!-- 5 ULUL 3/3 · APLIKASI WEB + PENGGABUNGAN -->
-<section data-obj="beaker" data-scale=".45" data-who="Muhammad Ulul Arhami">
+<!-- 5 ULUL 3/4 · APLIKASI SPJ + PENGGABUNGAN -->
+<section data-obj="beaker" data-scale=".5" data-who="Muhammad Ulul Arhami">
   <div class="s">
     <p class="eyebrow a">4 · Pengembangan Aplikasi Web &amp; Penggabungan Sistem</p>
     <h2 class="split">Aplikasi kerja, <em>satu</em> akun.</h2>
-    <div class="grid3">
+    <div class="grid2 wide">
       <div class="card a">
         <div class="card-h"><h3>Aplikasi SPJ</h3><span class="code">SPJ</span></div>
         <ol class="steps">
@@ -416,15 +432,6 @@ body.is-cover #logo{opacity:0}
           <li><i>02</i>Rancangan tampilan dan alur penggunaan</li>
           <li><i>03</i>Pembangunan tampilan pengguna dan pengisian data transaksi</li>
         </ol>
-      </div>
-      <div class="card onyx a">
-        <div class="card-h"><h3>Portal Patologi Klinik</h3><span class="code">IPK</span></div>
-        <div class="stats">
-          <div class="stat"><span class="n count" data-to="11">11</span><span class="u">tautan<br>kerja</span></div>
-          <div class="stat"><span class="n count" data-to="3">3</span><span class="u">kelompok</span></div>
-        </div>
-        <p style="font-size:19px;color:#bdbdb8;line-height:1.4">Dilengkapi pencarian dan penyaringan.</p>
-        <span class="pill run" style="align-self:flex-start">Selesai · tautan diperiksa</span>
       </div>
       <div class="card tng a">
         <div class="card-h"><h3>Tiga aplikasi, satu sistem</h3></div>
@@ -439,7 +446,29 @@ body.is-cover #logo{opacity:0}
   </div>
 </section>
 
-<!-- 6 DZAKKY 1/2 · SISTEM UTAMA, HAK AKSES, LOG -->
+<!-- 6 ULUL 4/4 · PORTAL INSTALASI: PATKLIN + SAMRES -->
+<section data-obj="none" data-who="Muhammad Ulul Arhami">
+  <div class="s">
+    <p class="eyebrow a">4 · Pengembangan Aplikasi Web · Portal Instalasi</p>
+    <h2 class="split">Dua portal, <em>satu pintu</em>.</h2>
+    <div class="apps">
+      <div class="app a">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i><span>patklin.vercel.app</span></div><img src="assets/app-patklin.jpeg" alt="Beranda Portal Instalasi Patologi Klinik: 21 tautan, 3 kategori, 24 jam akses"></div>
+        <div class="card-h"><h3>Portal Instalasi Patologi Klinik</h3><span class="pill done">Daring</span></div>
+        <p>Satu pintu untuk jadwal layanan, hasil pemeriksaan, pengelolaan alat, dan rekaman mutu, dengan pintasan masuk ke LIMS.</p>
+        <div class="facts"><span><b>21</b>tautan kerja</span><span><b>3</b>kategori</span><span><b>24 jam</b>akses</span></div>
+      </div>
+      <div class="app a">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i><span>samres-eta.vercel.app</span></div><img src="assets/app-samres.jpeg" alt="Beranda SAMRES Portal Dokumen: 38 dokumen dalam 6 kategori"></div>
+        <div class="card-h"><h3>SAMRES · Portal Dokumen</h3><span class="pill done">Daring</span></div>
+        <p>Dokumen instalasi Sampling, Media, Reagensia &amp; Sterilisasi tersimpan rapi, dengan pencarian cepat dan penanda favorit.</p>
+        <div class="facts"><span><b>38</b>dokumen</span><span><b>6</b>kategori</span><span><b>Ctrl K</b>cari cepat</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 DZAKKY 1/2 · SISTEM UTAMA, HAK AKSES, LOG -->
 <section data-obj="molecule" data-scale=".45" data-who="Dzakkiyansyah" data-wipe>
   <div class="s">
     <p class="eyebrow a">Dzakkiyansyah · Sistem Utama · Hak Akses · Log Aktivitas</p>
@@ -466,7 +495,7 @@ body.is-cover #logo{opacity:0}
   </div>
 </section>
 
-<!-- 7 DZAKKY 2/2 · WHATSAPP + KEUANGAN -->
+<!-- 8 DZAKKY 2/2 · WHATSAPP + KEUANGAN -->
 <section data-obj="tubes" data-scale=".45" data-who="Dzakkiyansyah">
   <div class="s">
     <p class="eyebrow a">Notifikasi WhatsApp · Sistem Keuangan</p>
@@ -493,7 +522,7 @@ body.is-cover #logo{opacity:0}
   </div>
 </section>
 
-<!-- 8 BAGIAN UMUM · PRAKOM -->
+<!-- 9 BAGIAN UMUM · PRAKOM -->
 <section data-obj="flask" data-who="Bagian Umum · Prakom" data-wipe>
   <div class="s">
     <p class="eyebrow a">Pranata Komputer · Bagian Umum · Dukungan Teknis Harian</p>
@@ -508,17 +537,13 @@ body.is-cover #logo{opacity:0}
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></svg></div>
           <div><h3>Perangkat pegawai &amp; pencetak</h3><p>Penanganan komputer pegawai dan printer.</p></div><span></span>
         </div>
-        <div class="row a">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></div>
-          <div><h3>Dokumen kegiatan</h3><p>Penyusunan dokumen pendukung kegiatan balai.</p></div><span></span>
-        </div>
       </div>
       <p class="note a">Dikerjakan bersama oleh <b>Muhammad Ulul Arhami</b> dan <b>Dzakkiyansyah</b>.</p>
     </div>
   </div>
 </section>
 
-<!-- 9 HUMAS 1/2 · INSTAGRAM -->
+<!-- 10 HUMAS 1/2 · INSTAGRAM -->
 <section data-obj="none" data-who="Pranata Humas" data-wipe>
   <div class="s hx">
     <div class="hx-l">
@@ -548,7 +573,7 @@ body.is-cover #logo{opacity:0}
   </div>
 </section>
 
-<!-- 10 HUMAS 2/2 · TIKTOK -->
+<!-- 11 HUMAS 2/2 · TIKTOK -->
 <section data-obj="none" data-who="Pranata Humas">
   <div class="s hx">
     <div class="hx-l">
@@ -576,14 +601,14 @@ body.is-cover #logo{opacity:0}
   </div>
 </section>
 
-<!-- 11 CLOSING -->
+<!-- 12 CLOSING -->
 <section class="dark closing" data-obj="flask" data-who="Terima kasih">
   <div class="s">
     <p class="eyebrow a">Labkesmas Banda Aceh · November 2026</p>
     <h1 class="split">Terima <em>kasih</em>.</h1>
     <div class="duo a">
       <div><strong>Muhammad Ulul Arhami</strong><span>Pranata Komputer</span></div>
-      <div><strong>Dzakkiyansyah</strong><span>Sistem Informasi Laboratorium</span></div>
+      <div><strong>Dzakkiyansyah</strong><span>Pranata Komputer</span></div>
       <div><strong>Rafika Syifa</strong><span>Pranata Humas</span></div>
       <div><strong>Dina Febriayanti</strong><span>Pranata Humas</span></div>
     </div>
