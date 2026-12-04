@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Progres Prakom &amp; Humas November 2026</title>
+<title>Progres November &amp; Desember 2026</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -321,6 +321,30 @@ body.is-cover #logo{opacity:0}
 .post .tot{display:flex;flex-direction:column;align-items:flex-end;font-size:13px;font-weight:600;color:var(--muted);line-height:1.1}
 .post .tot b{font-family:var(--f-display);font-size:34px;font-weight:800;color:var(--onyx);letter-spacing:-.02em}
 
+
+
+
+/* cover: cut-out team photo in the centre, giant word behind */
+.cv{position:relative;height:900px;overflow:hidden}
+.cv-top{position:absolute;left:110px;right:110px;top:44px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+.cv-top .brand{height:58px}
+.cv-sun{position:absolute;left:50%;top:350px;width:480px;height:480px;margin-left:-240px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#FFB15C,var(--tangerine) 55%,var(--tangerine-deep));z-index:1}
+.reveal .cover .cv-word{font-family:var(--f-display);position:absolute;left:0;right:0;top:96px;text-align:center;font-size:262px;line-height:.86;font-weight:800;letter-spacing:-.05em;color:var(--onyx);z-index:2;margin:0}
+.cv-people{position:absolute;left:50%;bottom:0;width:640px;height:630px;margin-left:-320px;z-index:3}
+.cv-people img{display:block;width:100%;height:100%;object-fit:contain;object-position:bottom;margin:0;max-width:none;max-height:none}
+.cv-left{position:absolute;left:110px;bottom:110px;display:flex;flex-direction:column;gap:6px;z-index:4}
+.cv-when{display:flex;flex-direction:column;margin-top:8px}
+.reveal .cv-when em{font-size:70px;line-height:.98}
+.cv-year{font-family:var(--f-display);font-size:58px;font-weight:800;letter-spacing:-.03em;line-height:1;margin-top:6px}
+.cv-right{position:absolute;right:110px;bottom:110px;display:flex;flex-direction:column;gap:26px;text-align:right;z-index:4}
+.cv-right div{display:flex;flex-direction:column;gap:4px}
+.cv-right span{font-family:var(--f-mono);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.cv-right strong{font-family:var(--f-display);font-size:28px;font-weight:700;letter-spacing:-.01em;line-height:1.15}
+.tag{position:absolute;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:7px;font-family:var(--f-mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;padding:7px 12px;border-radius:999px;background:var(--onyx);color:var(--chalk);box-shadow:0 8px 20px -8px rgba(20,20,20,.6)}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--tangerine)}
+.tag.hm{background:var(--tangerine);color:var(--onyx)}
+.tag.hm::before{background:var(--onyx)}
+
 @media (prefers-reduced-motion:reduce){#bg,#bg::after{transition:none}}
 </style>
 
@@ -331,27 +355,36 @@ body.is-cover #logo{opacity:0}
 <canvas id="lab3d" aria-hidden="true"></canvas>
 <div id="grain"></div>
 <div id="wipe"></div>
-<div id="foot"><span class="dot"></span><span>Labkesmas Banda Aceh · Nov 2026</span><b id="who">Prakom &amp; Humas</b></div>
+<div id="foot"><span class="dot"></span><span>Labkesmas Banda Aceh · Nov–Des 2026</span><b id="who">Prakom &amp; Humas</b></div>
 <img id="logo" src="assets/logo-labkesmas.png" alt="Kemenkes Labkesmas Banda Aceh">
 
 <div class="reveal">
 <div class="slides">
 
 <!-- 1 COVER -->
-<section class="cover" data-obj="flask" data-who="Prakom &amp; Humas">
-  <div class="s">
-    <div class="brand-head a">
+<section class="cover" data-obj="none" data-who="Prakom &amp; Humas">
+  <div class="cv">
+    <div class="cv-top a">
       <img class="brand" src="assets/logo-labkesmas.png" alt="Kemenkes Labkesmas Banda Aceh">
-      <p class="eyebrow">Laporan Progres Bulanan · November 2026</p>
+      <p class="eyebrow">Laporan Progres · Pranata Komputer &amp; Pranata Humas</p>
     </div>
-    <div class="col">
-      <h1 class="split">Data bekerja, <em>publik</em> terhubung.</h1>
-      <p class="lead a">Ringkasan kerja Pranata Komputer dan Pranata Humas bulan ini: otomatisasi data, aplikasi web, dan kinerja media sosial.</p>
+    <div class="cv-sun"></div>
+    <h1 class="cv-word split">Progres</h1>
+    <div class="cv-people a">
+      <img src="assets/tim-cutout.webp" alt="Foto bersama: Muhammad Ulul Arhami di belakang, Rafika Syifa di kiri, Dina Febriyanti di kanan, Dzakkiyansyah di depan">
+      <span class="tag" style="left:54%;top:22%">Ulul Arhami</span>
+      <span class="tag hm" style="left:22%;top:50%">Rafika Syifa</span>
+      <span class="tag hm" style="left:78%;top:49%">Dina Febriyanti</span>
+      <span class="tag" style="left:52%;top:79%">Dzakkiyansyah</span>
     </div>
-    <div class="meta a">
+    <div class="cv-left a">
+      <p class="eyebrow">Periode</p>
+      <p class="cv-when"><em>November</em><em>&amp; Desember</em></p>
+      <span class="cv-year">2026</span>
+    </div>
+    <div class="cv-right a">
       <div><span>Pranata Komputer</span><strong>Muhammad Ulul Arhami</strong><strong>Dzakkiyansyah</strong></div>
       <div><span>Pranata Humas</span><strong>Rafika Syifa</strong><strong>Dina Febriyanti</strong></div>
-      <div><span>Periode</span><strong>November 2026</strong></div>
     </div>
   </div>
 </section>
@@ -642,7 +675,7 @@ body.is-cover #logo{opacity:0}
 <section data-obj="none" data-who="Pranata Humas">
   <div class="s hx">
     <div class="hx-l">
-      <p class="eyebrow a">Rafika Syifa &amp; Dina Febriayanti · Pranata Humas · TikTok</p>
+      <p class="eyebrow a">Rafika Syifa &amp; Dina Febriyanti · Pranata Humas · TikTok</p>
       <h2 class="split">TikTok: interaksi naik, <em>komentar</em> dua kali lipat.</h2>
       <div class="card a tbl-card">
         <table class="tbl">
@@ -669,13 +702,13 @@ body.is-cover #logo{opacity:0}
 <!-- 13 CLOSING -->
 <section class="dark closing" data-obj="flask" data-who="Terima kasih">
   <div class="s">
-    <p class="eyebrow a">Labkesmas Banda Aceh · November 2026</p>
+    <p class="eyebrow a">Labkesmas Banda Aceh · November &amp; Desember 2026</p>
     <h1 class="split">Terima <em>kasih</em>.</h1>
     <div class="duo a">
       <div><strong>Muhammad Ulul Arhami</strong><span>Pranata Komputer</span></div>
       <div><strong>Dzakkiyansyah</strong><span>Pranata Komputer</span></div>
       <div><strong>Rafika Syifa</strong><span>Pranata Humas</span></div>
-      <div><strong>Dina Febriayanti</strong><span>Pranata Humas</span></div>
+      <div><strong>Dina Febriyanti</strong><span>Pranata Humas</span></div>
     </div>
   </div>
 </section>
